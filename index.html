@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Studio Lux | Frizerski Salon &amp; Hair Atelier (Demo Portfolio)</title>
+  <meta name="description" content="Studio Lux — luksuzni frizerski salon, balayage, nega kose i svečane frizure. Napomena: Ovo je demo portfolio sajt dizajnera.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Studio Lux | Vaša kosa, naša umetnost">
+  <meta property="og:description" content="Ekskluzivni frizerski atelje. Personalizovano šišanje, kolorizacija i rituali nege kose. (Demo prikaz rada)">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sr_RS">
+
+  <!-- Google Fonts: Cormorant Garamond + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 0. DEMO BANNER (Sticky, Dismissible) -->
+  <div id="demo-banner" class="demo-banner" role="region" aria-label="Obaveštenje o demo verziji sajta">
+    <div class="container demo-banner__inner">
+      <p class="demo-banner__text">
+        <span aria-hidden="true">⚠️</span> <strong>DEMO SAJT</strong> — Ovo je prikaz rada dizajnera. Nije zvanična stranica frizerskog salona.
+      </p>
+      <button id="close-demo-banner" class="demo-banner__close" aria-label="Zatvori obaveštenje o demo sajtu" title="Zatvori">
+        &times;
+      </button>
+    </div>
+  </div>
+
+  <!-- 1. STICKY NAVIGACIJA SA GLASSMORPHISM EFEKTOM -->
+  <header id="main-header" class="site-header">
+    <div class="container header__inner">
+      <a href="#pocetna" class="logo" aria-label="Studio Lux početna">
+        <span class="logo__main">STUDIO <span class="logo__gold">LUX</span></span>
+        <span class="logo__sub">HAIR ATELIER</span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Glavna navigacija">
+        <ul class="nav__list">
+          <li><a href="#pocetna" class="nav__link">Početna</a></li>
+          <li><a href="#usluge" class="nav__link">Usluge</a></li>
+          <li><a href="#galerija" class="nav__link">Galerija</a></li>
+          <li><a href="#tim" class="nav__link">Tim</a></li>
+          <li><a href="#cene" class="nav__link">Cene</a></li>
+          <li><a href="#kontakt" class="nav__link">Kontakt</a></li>
+        </ul>
+        <button type="button" class="btn btn--gold nav__cta magnetic-btn open-modal-btn">Zakaži termin</button>
+      </nav>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Otvori meni" aria-expanded="false" aria-controls="primary-nav">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SEKCIJA -->
+    <section id="pocetna" class="hero">
+      <div
+        class="hero__bg"
+        id="hero-parallax"
+        style="background-image: url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1800&q=85');"
+        role="img"
+        aria-label="Luksuzan enterijer frizerskog salona Studio Lux"
+      ></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <span class="eyebrow hero-fade">HAUTE COIFFURE &bull; BEOGRAD</span>
+        <h1 class="hero__title hero-fade">Vaša kosa, naša umetnost</h1>
+        <p class="hero__subtitle hero-fade">
+          Gde se preciznost arhitektonskog šišanja, suptilne nijanse balayage tehnike i holistički rituali nege spajaju u mirnom, intimnom ambijentu.
+        </p>
+        <div class="hero__actions hero-fade">
+          <button type="button" class="btn btn--gold magnetic-btn open-modal-btn">Zakaži termin</button>
+          <a href="#usluge" class="btn btn--outline-light magnetic-btn">Pogledaj usluge</a>
+        </div>
+      </div>
+
+      <a href="#o-nama" class="scroll-down" aria-label="Skroluj do sekcije O nama">
+        <span class="scroll-down__label">Istraži</span>
+        <span class="scroll-down__line"></span>
+      </a>
+    </section>
+
+    <!-- 3. O NAMA -->
+    <section id="o-nama" class="section about">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <div class="about__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80"
+              alt="Stilizovanje kose u mirnom ambijentu salona Studio Lux"
+              loading="lazy"
+              class="about__img"
+              id="about-parallax"
+            >
+          </div>
+          <div class="about__accent-box" aria-hidden="true"></div>
+        </div>
+
+        <div class="about__content reveal">
+          <span class="eyebrow">FILOZOFIJA SALONA</span>
+          <h2 class="section__title">Tišina, svetlost i personalizovana estetika</h2>
+          <p class="about__lead">
+            <strong>Studio Lux</strong> je kreiran kao utočište od gradske užurbanosti — prostor u kojem se svakom klijentu posvećuje nepodeljena pažnja, bez žurbe i kompromisa.
+          </p>
+          <p class="about__text">
+            Inspirisani skandinavskim minimalizmom i pariskom školom kolorizacije, biramo isključivo čiste, botaničke formule koje čuvaju strukturu i prirodni sjaj vlasi. Svaka poseta počinje detaljnom konsultacijom kako bismo oblikovali frizuru koja prati teksturu Vaše kose i Vaš životni ritam.
+          </p>
+          <div class="about__signature">
+            <span class="about__sig-name">Elena Kovač</span>
+            <span class="about__sig-role">Kreativni direktor &amp; osnivač</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. USLUGE (Grid od 6 kartica) -->
+    <section id="usluge" class="section section--cream services">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">NAŠA PONUDA</span>
+          <h2 class="section__title">Usluge ateljea</h2>
+          <p class="section__subtitle">Pažljivo osmišljeni tretmani i tehnike prilagođene zdravlju, pokretu i prirodnoj lepoti Vaše kose.</p>
+        </div>
+
+        <div class="services__grid">
+          <!-- 1. Šišanje -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+            </div>
+            <h3 class="service-card__title">Šišanje</h3>
+            <p class="service-card__desc">Personalizovano oblikovanje prema konturama lica i prirodnom padu kose, uz pranje i završno stilizovanje.</p>
+            <div class="service-card__footer">
+              <span class="service-card__price">od 3.800 RSD</span>
+              <button type="button" class="service-card__link open-modal-btn">Zakaži &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 2. Farbanje -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            </div>
+            <h3 class="service-card__title">Farbanje</h3>
+            <p class="service-card__desc">Dubinske, sjajne boje bez amonijaka sa formulama obogaćenim biljnim uljima i zaštitom pigmenta.</p>
+            <div class="service-card__footer">
+              <span class="service-card__price">od 6.500 RSD</span>
+              <button type="button" class="service-card__link open-modal-btn">Zakaži &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 3. Pramenovi -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3v18"/><path d="M8 6c0 4 8 4 8 8s-8 4-8 8"/><path d="M16 6c0 4-8 4-8 8s8 4 8 8"/></svg>
+            </div>
+            <h3 class="service-card__title">Pramenovi</h3>
+            <p class="service-card__desc">Balayage, AirTouch i Babylights tehnike za suptilne, suncem okupane prelaze bez oštrih linija izrastka.</p>
+            <div class="service-card__footer">
+              <span class="service-card__price">od 11.500 RSD</span>
+              <button type="button" class="service-card__link open-modal-btn">Zakaži &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 4. Tretmani -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"/></svg>
+            </div>
+            <h3 class="service-card__title">Tretmani</h3>
+            <p class="service-card__desc">Dubinska rekonstrukcija keratina, botoks kose i spa rituali vlasišta za obnovu elastičnosti i svilenkast sjaj.</p>
+            <div class="service-card__footer">
+              <span class="service-card__price">od 5.200 RSD</span>
+              <button type="button" class="service-card__link open-modal-btn">Zakaži &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 5. Feniranje -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg>
+            </div>
+            <h3 class="service-card__title">Feniranje</h3>
+            <p class="service-card__desc">Postojan volumen, nežni talasi ili besprekorno ravna tekstura uz termalnu zaštitu visokog sjaja.</p>
+            <div class="service-card__footer">
+              <span class="service-card__price">od 2.400 RSD</span>
+              <button type="button" class="service-card__link open-modal-btn">Zakaži &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 6. Svečane frizure -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/></svg>
+            </div>
+            <h3 class="service-card__title">Svečane frizure</h3>
+            <p class="service-card__desc">Sofisticirane punđe, editorial talasi i bridal stilizovanje za venčanja, gala večeri i posebne prilike.</p>
+            <div class="service-card__footer">
+              <span class="service-card__price">od 6.000 RSD</span>
+              <button type="button" class="service-card__link open-modal-btn">Zakaži &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. GALERIJA RADOVA (Masonry Grid + Lightbox) -->
+    <section id="galerija" class="section gallery">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">PORTFOLIO RADOVA</span>
+          <h2 class="section__title">Inspiracija i teksture</h2>
+          <p class="section__subtitle">Odabrani radovi našeg tima — kliknite na fotografiju za prikaz u punoj rezoluciji.</p>
+        </div>
+
+        <div class="masonry-grid" id="gallery-grid">
+          <figure class="masonry-item reveal" data-index="0">
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80" alt="Topli balayage prelazi i prirodni talasi" loading="lazy">
+            <figcaption class="masonry-item__overlay">
+              <span>Balayage &amp; Gloss</span>
+              <small>Kliknite za uvećanje</small>
+            </figcaption>
+          </figure>
+
+          <figure class="masonry-item reveal" data-index="1">
+            <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=80" alt="Precizno bob šišanje sa visokim sjajem" loading="lazy">
+            <figcaption class="masonry-item__overlay">
+              <span>Arhitektonski Bob</span>
+              <small>Kliknite za uvećanje</small>
+            </figcaption>
+          </figure>
+
+          <figure class="masonry-item reveal" data-index="2">
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80" alt="Proces profesionalnog stilizovanja u salonu" loading="lazy">
+            <figcaption class="masonry-item__overlay">
+              <span>Editorial Styling</span>
+              <small>Kliknite za uvećanje</small>
+            </figcaption>
+          </figure>
+
+          <figure class="masonry-item reveal" data-index="3">
+            <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=800&q=80" alt="Minimalistički enterijer i detalji nege" loading="lazy">
+            <figcaption class="masonry-item__overlay">
+              <span>Atelier Ambijent</span>
+              <small>Kliknite za uvećanje</small>
+            </figcaption>
+          </figure>
+
+          <figure class="masonry-item reveal" data-index="4">
+            <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=80" alt="Elegantna svečana frizura za posebne prilike" loading="lazy">
+            <figcaption class="masonry-item__overlay">
+              <span>Bridal &amp; Evening</span>
+              <small>Kliknite za uvećanje</small>
+            </figcaption>
+          </figure>
+
+          <figure class="masonry-item reveal" data-index="5">
+            <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=800&q=80" alt="Zdrava i sjajna kosa nakon keratinskog tretmana" loading="lazy">
+            <figcaption class="masonry-item__overlay">
+              <span>Silk Keratin Ritual</span>
+              <small>Kliknite za uvećanje</small>
+            </figcaption>
+          </figure>
+
+          <figure class="masonry-item reveal" data-index="6">
+            <img src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?auto=format&fit=crop&w=800&q=80" alt="Prirodni bakarni i zlatni tonovi kose" loading="lazy">
+            <figcaption class="masonry-item__overlay">
+              <span>Warm Copper Tone</span>
+              <small>Kliknite za uvećanje</small>
+            </figcaption>
+          </figure>
+
+          <figure class="masonry-item reveal" data-index="7">
+            <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=800&q=80" alt="Voluminozno feniranje i meki talasi" loading="lazy">
+            <figcaption class="masonry-item__overlay">
+              <span>Velvet Blowout</span>
+              <small>Kliknite za uvećanje</small>
+            </figcaption>
+          </figure>
+
+          <figure class="masonry-item reveal" data-index="8">
+            <img src="https://images.unsplash.com/photo-1522337094846-8a818192de1f?auto=format&fit=crop&w=800&q=80" alt="Detalj nege kose organskim uljima" loading="lazy">
+            <figcaption class="masonry-item__overlay">
+              <span>Botanical Care</span>
+              <small>Kliknite za uvećanje</small>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. TIM -->
+    <section id="tim" class="section section--blush team">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">UMETNICI I STILISTI</span>
+          <h2 class="section__title">Naš tim</h2>
+          <p class="section__subtitle">Posvećeni profesionalci sa međunarodnim edukacijama iz Pariza, Londona i Milana.</p>
+        </div>
+
+        <div class="team__grid">
+          <article class="team-card reveal">
+            <div class="team-card__media">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=80" alt="Elena Kovač - Kreativni direktor" loading="lazy">
+            </div>
+            <div class="team-card__body">
+              <h3 class="team-card__name">Elena Kovač</h3>
+              <span class="team-card__role">Kreativni direktor &amp; Master Stylist</span>
+              <div class="team-card__socials">
+                <a href="#kontakt" aria-label="Instagram Elena Kovač (Demo)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-card__media">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80" alt="Luka Savić - Senior Colorist" loading="lazy">
+            </div>
+            <div class="team-card__body">
+              <h3 class="team-card__name">Luka Savić</h3>
+              <span class="team-card__role">Senior Colorist • Balayage Specijalista</span>
+              <div class="team-card__socials">
+                <a href="#kontakt" aria-label="Instagram Luka Savić (Demo)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-card__media">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="Sara Mitrović - Editorial & Bridal Stylist" loading="lazy">
+            </div>
+            <div class="team-card__body">
+              <h3 class="team-card__name">Sara Mitrović</h3>
+              <span class="team-card__role">Editorial &amp; Bridal Stylist</span>
+              <div class="team-card__socials">
+                <a href="#kontakt" aria-label="Instagram Sara Mitrović (Demo)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-card__media">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=80" alt="Mina Đorđević - Trichology & Hair Spa" loading="lazy">
+            </div>
+            <div class="team-card__body">
+              <h3 class="team-card__name">Mina Đorđević</h3>
+              <span class="team-card__role">Specijalista za negu i oporavak kose</span>
+              <div class="team-card__socials">
+                <a href="#kontakt" aria-label="Instagram Mina Đorđević (Demo)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CENOVNIK (Dve kolone sa elegantnim linijama) -->
+    <section id="cene" class="section pricing">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">TRANSPARENTNOST</span>
+          <h2 class="section__title">Cenovnik usluga</h2>
+          <p class="section__subtitle">Sve cene uključuju individualnu konsultaciju, pranje luksuznom kozmetikom i završno stilizovanje.</p>
+          <p class="illustrative-note">* Prikazane cene su ilustrativne i služe prikazu dizajna.</p>
+        </div>
+
+        <div class="pricing__grid">
+          <!-- Kolona 1 -->
+          <div class="pricing-col reveal">
+            <h3 class="pricing-col__title">Šišanje &amp; Stilizovanje</h3>
+            <ul class="pricing-list">
+              <li class="pricing-item">
+                <div class="pricing-item__info">
+                  <span class="pricing-item__name">Žensko šišanje &amp; feniranje (kratka/srednja kosa)</span>
+                  <span class="pricing-item__meta">60 min &bull; Konsultacija uključena</span>
+                </div>
+                <span class="pricing-item__dots" aria-hidden="true"></span>
+                <span class="pricing-item__price">3.800 RSD</span>
+              </li>
+              <li class="pricing-item">
+                <div class="pricing-item__info">
+                  <span class="pricing-item__name">Žensko šišanje &amp; feniranje (duga kosa)</span>
+                  <span class="pricing-item__meta">75 min &bull; Dubinska hidratacija</span>
+                </div>
+                <span class="pricing-item__dots" aria-hidden="true"></span>
+                <span class="pricing-item__price">4.500 RSD</span>
+              </li>
+              <li class="pricing-item">
+                <div class="pricing-item__info">
+                  <span class="pricing-item__name">Muško stilizovano šišanje</span>
+                  <span class="pricing-item__meta">45 min &bull; Masaža vlasišta</span>
+                </div>
+                <span class="pricing-item__dots" aria-hidden="true"></span>
+                <span class="pricing-item__price">2.600 RSD</span>
+              </li>
+              <li class="pricing-item">
+                <div class="pricing-item__info">
+                  <span class="pricing-item__name">Luksuzno feniranje (ravno ili talasi)</span>
+                  <span class="pricing-item__meta">45 min &bull; Termalna zaštita</span>
+                </div>
+                <span class="pricing-item__dots" aria-hidden="true"></span>
+                <span class="pricing-item__price">2.400 RSD</span>
+              </li>
+              <li class="pricing-item">
+                <div class="pricing-item__info">
+                  <span class="pricing-item__name">Svečana / Bridal frizura</span>
+                  <span class="pricing-item__meta">90 min &bull; Po dogovoru</span>
+                </div>
+                <span class="pricing-item__dots" aria-hidden="true"></span>
+                <span class="pricing-item__price">6.000 RSD</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Kolona 2 -->
+          <div class="pricing-col reveal">
+            <h3 class="pricing-col__title">Kolorizacija &amp; Nega</h3>
+            <ul class="pricing-list">
+              <li class="pricing-item">
+                <div class="pricing-item__info">
+                  <span class="pricing-item__name">Farbanje izrastka (Organic formula)</span>
+                  <span class="pricing-item__meta">90 min &bull; Bez amonijaka</span>
+                </div>
+                <span class="pricing-item__dots" aria-hidden="true"></span>
+                <span class="pricing-item__price">6.500 RSD</span>
+              </li>
+              <li class="pricing-item">
+                <div class="pricing-item__info">
+                  <span class="pricing-item__name">Balayage / AirTouch tehnika</span>
+                  <span class="pricing-item__meta">180 min &bull; Preliv + Plex zaštita</span>
+                </div>
+                <span class="pricing-item__dots" aria-hidden="true"></span>
+                <span class="pricing-item__price">13.500 RSD</span>
+              </li>
+              <li class="pricing-item">
+                <div class="pricing-item__info">
+                  <span class="pricing-item__name">Toner &amp; Gloss osvežavanje boje</span>
+                  <span class="pricing-item__meta">60 min &bull; Ogledalo sjaj</span>
+                </div>
+                <span class="pricing-item__dots" aria-hidden="true"></span>
+                <span class="pricing-item__price">4.900 RSD</span>
+              </li>
+              <li class="pricing-item">
+                <div class="pricing-item__info">
+                  <span class="pricing-item__name">Botanical Hair Spa &amp; Rekonstrukcija</span>
+                  <span class="pricing-item__meta">60 min &bull; Dubinska obnova</span>
+                </div>
+                <span class="pricing-item__dots" aria-hidden="true"></span>
+                <span class="pricing-item__price">5.200 RSD</span>
+              </li>
+              <li class="pricing-item">
+                <div class="pricing-item__info">
+                  <span class="pricing-item__name">Keratinsko ispravljanje &amp; disciplina</span>
+                  <span class="pricing-item__meta">150 min &bull; Dugotrajan efekat</span>
+                </div>
+                <span class="pricing-item__dots" aria-hidden="true"></span>
+                <span class="pricing-item__price">14.000 RSD</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. TESTIMONIALS SLIDER -->
+    <section class="section section--cream testimonials" aria-label="Utisci klijenata">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">ISKUSTVA</span>
+          <h2 class="section__title">Utisci naših klijenata</h2>
+          <p class="illustrative-note">* Prikazani utisci su ilustrativni primeri u sklopu demo portfolija.</p>
+        </div>
+
+        <div class="slider reveal" id="testimonial-slider">
+          <div class="slider__track">
+            <blockquote class="slide is-active">
+              <div class="slide__stars" aria-label="5 od 5 zvezdica">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="slide__quote">„Prvi put sam izašla iz salona sa bojom koja izgleda potpuno prirodno, kao da sam provela mesec dana na moru. Atmosfera u Studio Lux-u je nestvarno mirna i opuštajuća.”</p>
+              <footer class="slide__author">
+                <strong>Teodora Vasić</strong>
+                <span>Klijentkinja ateljea (Ilustrativni primer)</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="slide">
+              <div class="slide__stars" aria-label="5 od 5 zvezdica">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="slide__quote">„Elena ima neverovatan osećaj za proporciju i teksturu kose. Frizura pada savršeno čak i kada je sama sušim kod kuće, bez ikakvog truda.”</p>
+              <footer class="slide__author">
+                <strong>Katarina Nikolić</strong>
+                <span>Arhitekta (Ilustrativni primer)</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="slide">
+              <div class="slide__stars" aria-label="5 od 5 zvezdica">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="slide__quote">„Botanical spa tretman je potpuno preporodio moju kosu nakon leta. Osoblje je izuzetno ljubazno, diskretno i posvećeno svakom detalju.”</p>
+              <footer class="slide__author">
+                <strong>Anja Simić</strong>
+                <span>Art direktor (Ilustrativni primer)</span>
+              </footer>
+            </blockquote>
+          </div>
+
+          <div class="slider__controls">
+            <button type="button" class="slider__btn" id="prev-slide" aria-label="Prethodna recenzija">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="slider__dots" role="tablist" aria-label="Izbor recenzije">
+              <button type="button" class="slider__dot is-active" data-slide="0" aria-label="Recenzija 1"></button>
+              <button type="button" class="slider__dot" data-slide="1" aria-label="Recenzija 2"></button>
+              <button type="button" class="slider__dot" data-slide="2" aria-label="Recenzija 3"></button>
+            </div>
+            <button type="button" class="slider__btn" id="next-slide" aria-label="Sledeća recenzija">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. KONTAKT -->
+    <section id="kontakt" class="section contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">REZERVACIJE</span>
+          <h2 class="section__title">Zakažite Vaš trenutak</h2>
+          <p class="section__subtitle">Pošaljite upit za termin ili besplatnu petnaestominutnu konsultaciju sa našim stilistima.</p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Forma -->
+          <div class="contact-card reveal">
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="c-name">Ime i prezime *</label>
+                <input type="text" id="c-name" required placeholder="Vaše ime i prezime">
+                <span class="form-error" id="err-c-name"></span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="c-email">Email adresa *</label>
+                  <input type="email" id="c-email" required placeholder="ime@primer.rs">
+                  <span class="form-error" id="err-c-email"></span>
+                </div>
+                <div class="form-group">
+                  <label for="c-phone">Telefon *</label>
+                  <input type="tel" id="c-phone" required placeholder="+381 60 000 0000">
+                  <span class="form-error" id="err-c-phone"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="c-service">Željena usluga *</label>
+                  <select id="c-service" required>
+                    <option value="">Izaberite uslugu...</option>
+                    <option value="sisanje">Šišanje</option>
+                    <option value="farbanje">Farbanje</option>
+                    <option value="pramenovi">Pramenovi (Balayage / AirTouch)</option>
+                    <option value="tretmani">Tretmani nege</option>
+                    <option value="feniranje">Feniranje</option>
+                    <option value="svecane">Svečane frizure</option>
+                  </select>
+                  <span class="form-error" id="err-c-service"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="c-date">Željeni datum *</label>
+                  <input type="date" id="c-date" required>
+                  <span class="form-error" id="err-c-date"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="c-message">Napomena (opciono)</label>
+                <textarea id="c-message" rows="3" placeholder="Dužina kose, željeni stilista ili napomena..."></textarea>
+              </div>
+
+              <p class="form-demo-notice">
+                Ovo je demo forma — podaci se ne šalju nigde.
+              </p>
+
+              <button type="submit" class="btn btn--dark btn--full magnetic-btn">Pošalji zahtev za termin</button>
+
+              <div class="form-success" id="contact-success" role="status" aria-live="polite" hidden>
+                <strong>Demo potvrda:</strong> Vaš zahtev je uspešno validiran u okviru demo prikaza. Podaci nisu nigde poslati.
+              </div>
+            </form>
+          </div>
+
+          <!-- Info + Mapa -->
+          <div class="contact-side reveal">
+            <div class="contact-details">
+              <h3>Studio Lux Atelier</h3>
+              <ul class="contact-details__list">
+                <li>
+                  <strong>Adresa</strong>
+                  <span>Knez Mihailova 30, II sprat, Beograd (Ilustrativna lokacija)</span>
+                </li>
+                <li>
+                  <strong>Telefon</strong>
+                  <span>+381 11 555 0148</span>
+                </li>
+                <li>
+                  <strong>Email</strong>
+                  <span>atelier@studiolux-demo.example</span>
+                </li>
+                <li>
+                  <strong>Radno vreme</strong>
+                  <span>Uto – Sub: 09:00 – 20:00 (Nedelja i ponedeljak zatvoreno)</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="contact-map" aria-label="Ilustrativna mapa lokacije u Beogradu">
+              <iframe
+                title="Mapa lokacije - Studio Lux (Demo)"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=20.4535%2C44.8145%2C20.4635%2C44.8205&amp;layer=mapnik&amp;marker=44.8175%2C20.4585"
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <!-- Istaknut DEMO Disclaimer -->
+      <div class="footer__disclaimer" role="note">
+        <strong>DEMO PORTFOLIO NAPOMENA:</strong> Ovaj sajt je izrađen isključivo u svrhu prikaza dizajnerskog rada. Svi podaci, cene, imena i slike su ilustrativni i ne predstavljaju stvarnu firmu.
+      </div>
+
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#pocetna" class="logo logo--light">
+            <span class="logo__main">STUDIO <span class="logo__gold">LUX</span></span>
+            <span class="logo__sub">HAIR ATELIER</span>
+          </a>
+          <p class="footer__desc">
+            Minimalistički luksuz, zdrava kosa i bezvremenska elegancija u srcu grada.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h4>Atelje</h4>
+          <ul>
+            <li><a href="#pocetna">Početna</a></li>
+            <li><a href="#o-nama">O nama</a></li>
+            <li><a href="#usluge">Usluge</a></li>
+            <li><a href="#cene">Cenovnik</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Istraži</h4>
+          <ul>
+            <li><a href="#galerija">Galerija radova</a></li>
+            <li><a href="#tim">Naš tim</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+            <li><a href="#" class="open-modal-btn">Zakaži termin</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Društvene mreže</h4>
+          <div class="footer__socials">
+            <a href="#kontakt" aria-label="Instagram (Demo)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#kontakt" aria-label="Pinterest (Demo)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M8 20l4-9"/><path d="M10.7 14c.437 1.263 1.43 2 2.55 2c2.071 0 3.75-1.554 3.75-4a5 5 0 1 0-9.7 1.7"/></svg>
+            </a>
+            <a href="mailto:atelier@studiolux-demo.example" aria-label="Email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Studio Lux — Demo Portfolio Dizajnera. Sva prava zadržana.</p>
+        <p>Prikaz rada &bull; Ilustrativni sadržaj</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL ZA ZAKAZIVANJE TERMINA -->
+  <div id="booking-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" id="modal-backdrop"></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="close-modal-btn" aria-label="Zatvori prozor">&times;</button>
+      <span class="eyebrow">ONLINE REZERVACIJA</span>
+      <h2 id="modal-title" class="modal__title">Zakažite Vaš termin</h2>
+      <p class="modal__subtitle">Odaberite uslugu i željeni datum posete ateljeu.</p>
+
+      <form id="modal-form" novalidate>
+        <div class="form-group">
+          <label for="m-name">Ime i prezime *</label>
+          <input type="text" id="m-name" required placeholder="Vaše ime i prezime">
+          <span class="form-error" id="err-m-name"></span>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="m-email">Email *</label>
+            <input type="email" id="m-email" required placeholder="ime@primer.rs">
+            <span class="form-error" id="err-m-email"></span>
+          </div>
+          <div class="form-group">
+            <label for="m-date">Datum *</label>
+            <input type="date" id="m-date" required>
+            <span class="form-error" id="err-m-date"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="m-service">Usluga *</label>
+          <select id="m-service" required>
+            <option value="">Izaberite uslugu...</option>
+            <option value="sisanje">Šišanje</option>
+            <option value="farbanje">Farbanje</option>
+            <option value="pramenovi">Pramenovi</option>
+            <option value="tretmani">Tretmani</option>
+            <option value="feniranje">Feniranje</option>
+            <option value="svecane">Svečane frizure</option>
+          </select>
+          <span class="form-error" id="err-m-service"></span>
+        </div>
+
+        <p class="form-demo-notice">
+          Ovo je demo forma — podaci se ne šalju nigde.
+        </p>
+
+        <button type="submit" class="btn btn--gold btn--full">Potvrdi demo rezervaciju</button>
+
+        <div class="form-success" id="modal-success" role="status" aria-live="polite" hidden>
+          <strong>Demo potvrda:</strong> Rezervacija je uspešno simulirana u demo prikazu. Podaci se ne čuvaju.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX GALERIJA -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Prikaz slike u punoj veličini" hidden>
+    <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Zatvori galeriju">&times;</button>
+    <button type="button" class="lightbox__nav lightbox__prev" id="lightbox-prev" aria-label="Prethodna slika">&#10094;</button>
+    <div class="lightbox__content">
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-caption" class="lightbox__caption"></p>
+    </div>
+    <button type="button" class="lightbox__nav lightbox__next" id="lightbox-next" aria-label="Sledeća slika">&#10095;</button>
+  </div>
+
+  <!-- BACK TO TOP DUGME -->
+  <button id="back-to-top" class="back-to-top" aria-label="Povratak na vrh" title="Na vrh">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- 11. FIXED DEMO PORTFOLIO BADGE -->
+  <div class="demo-badge" aria-label="Oznaka demo portfolija">
+    <span class="demo-badge__dot" aria-hidden="true"></span>
+    DEMO &bull; Portfolio
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
