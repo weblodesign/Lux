@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Suptilan parallax na slici u sekciji "O nama"
-    if (aboutParallax) {
+    if (aboutParallax && aboutParallax.parentElement) {
       const rect = aboutParallax.parentElement.getBoundingClientRect();
       if (rect.top < window.innerHeight && rect.bottom > 0) {
         const offset = (rect.top / window.innerHeight) * -35;
@@ -80,17 +80,26 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ========================================================================
-     2. MOBILNI HAMBURGER MENI
+     2. MOBILNI HAMBURGER MENI & OVERLAY LOCK
      ======================================================================== */
   const hamburgerBtn = document.getElementById('hamburger-btn');
   const primaryNav = document.getElementById('primary-nav');
+  const modal = document.getElementById('booking-modal');
+  const lightbox = document.getElementById('lightbox');
+
+  const syncBodyScrollLock = () => {
+    const navOpen = Boolean(primaryNav && primaryNav.classList.contains('is-open'));
+    const modalOpen = Boolean(modal && !modal.hidden);
+    const lightboxOpen = Boolean(lightbox && !lightbox.hidden);
+    document.body.style.overflow = navOpen || modalOpen || lightboxOpen ? 'hidden' : '';
+  };
 
   const setMenuState = (open) => {
     if (!hamburgerBtn || !primaryNav) return;
     primaryNav.classList.toggle('is-open', open);
     hamburgerBtn.classList.toggle('is-active', open);
     hamburgerBtn.setAttribute('aria-expanded', String(open));
-    document.body.style.overflow = open ? 'hidden' : '';
+    syncBodyScrollLock();
   };
 
   if (hamburgerBtn) {
@@ -130,7 +139,6 @@ document.addEventListener('DOMContentLoaded', () => {
      4. LIGHTBOX GALERIJA (Otvaranje, zatvaranje, next/prev, ESC)
      ======================================================================== */
   const galleryItems = Array.from(document.querySelectorAll('.masonry-item'));
-  const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightbox-img');
   const lightboxCaption = document.getElementById('lightbox-caption');
   const lbClose = document.getElementById('lightbox-close');
@@ -139,23 +147,26 @@ document.addEventListener('DOMContentLoaded', () => {
   let activeImgIndex = 0;
 
   const openLightbox = (index) => {
-    if (!lightbox || !galleryItems.length) return;
+    if (!lightbox || !galleryItems.length || !lightboxImg) return;
     activeImgIndex = (index + galleryItems.length) % galleryItems.length;
     const item = galleryItems[activeImgIndex];
     const img = item.querySelector('img');
     const title = item.querySelector('.masonry-item__overlay span');
+    if (!img) return;
 
     lightboxImg.src = img.src;
     lightboxImg.alt = img.alt;
-    lightboxCaption.textContent = title ? title.textContent : img.alt;
+    if (lightboxCaption) {
+      lightboxCaption.textContent = title ? title.textContent : img.alt;
+    }
     lightbox.hidden = false;
-    document.body.style.overflow = 'hidden';
+    syncBodyScrollLock();
   };
 
   const closeLightbox = () => {
     if (!lightbox) return;
     lightbox.hidden = true;
-    document.body.style.overflow = '';
+    syncBodyScrollLock();
   };
 
   galleryItems.forEach((item, idx) => {
@@ -219,7 +230,6 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ========================================================================
      6. MODAL ZA ZAKAZIVANJE TERMINA
      ======================================================================== */
-  const modal = document.getElementById('booking-modal');
   const modalBackdrop = document.getElementById('modal-backdrop');
   const closeModalBtn = document.getElementById('close-modal-btn');
   const openModalBtns = document.querySelectorAll('.open-modal-btn');
@@ -229,7 +239,7 @@ document.addEventListener('DOMContentLoaded', () => {
     setMenuState(false);
     if (!modal) return;
     modal.hidden = false;
-    document.body.style.overflow = 'hidden';
+    syncBodyScrollLock();
     const firstInput = modal.querySelector('input');
     if (firstInput) firstInput.focus();
   };
@@ -237,7 +247,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const closeModal = () => {
     if (!modal) return;
     modal.hidden = true;
-    document.body.style.overflow = '';
+    syncBodyScrollLock();
   };
 
   openModalBtns.forEach((btn) => btn.addEventListener('click', openModal));

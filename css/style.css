@@ -47,7 +47,7 @@ body {
   background-color: var(--color-cream-light);
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 img {
@@ -1105,8 +1105,21 @@ ul {
   font-size: 0.9rem;
 }
 
-.footer__col a:hover {
+.footer__col a:hover,
+.footer__link-btn:hover {
   color: var(--color-gold);
+}
+
+.footer__link-btn {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+  transition: color var(--transition);
 }
 
 .footer__socials {

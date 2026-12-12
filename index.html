@@ -29,7 +29,7 @@
       <p class="demo-banner__text">
         <span aria-hidden="true">⚠️</span> <strong>DEMO SAJT</strong> — Ovo je prikaz rada dizajnera. Nije zvanična stranica frizerskog salona.
       </p>
-      <button id="close-demo-banner" class="demo-banner__close" aria-label="Zatvori obaveštenje o demo sajtu" title="Zatvori">
+      <button type="button" id="close-demo-banner" class="demo-banner__close" aria-label="Zatvori obaveštenje o demo sajtu" title="Zatvori">
         &times;
       </button>
     </div>
@@ -55,7 +55,7 @@
         <button type="button" class="btn btn--gold nav__cta magnetic-btn open-modal-btn">Zakaži termin</button>
       </nav>
 
-      <button class="hamburger" id="hamburger-btn" aria-label="Otvori meni" aria-expanded="false" aria-controls="primary-nav">
+      <button type="button" class="hamburger" id="hamburger-btn" aria-label="Otvori meni" aria-expanded="false" aria-controls="primary-nav">
         <span class="hamburger__line"></span>
         <span class="hamburger__line"></span>
         <span class="hamburger__line"></span>
@@ -138,7 +138,7 @@
         <div class="services__grid">
           <!-- 1. Šišanje -->
           <article class="service-card reveal">
-            <div class="service-card__icon">
+            <div class="service-card__icon" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
             </div>
             <h3 class="service-card__title">Šišanje</h3>
@@ -151,7 +151,7 @@
 
           <!-- 2. Farbanje -->
           <article class="service-card reveal">
-            <div class="service-card__icon">
+            <div class="service-card__icon" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
             </div>
             <h3 class="service-card__title">Farbanje</h3>
@@ -164,7 +164,7 @@
 
           <!-- 3. Pramenovi -->
           <article class="service-card reveal">
-            <div class="service-card__icon">
+            <div class="service-card__icon" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3v18"/><path d="M8 6c0 4 8 4 8 8s-8 4-8 8"/><path d="M16 6c0 4-8 4-8 8s8 4 8 8"/></svg>
             </div>
             <h3 class="service-card__title">Pramenovi</h3>
@@ -177,7 +177,7 @@
 
           <!-- 4. Tretmani -->
           <article class="service-card reveal">
-            <div class="service-card__icon">
+            <div class="service-card__icon" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"/></svg>
             </div>
             <h3 class="service-card__title">Tretmani</h3>
@@ -190,7 +190,7 @@
 
           <!-- 5. Feniranje -->
           <article class="service-card reveal">
-            <div class="service-card__icon">
+            <div class="service-card__icon" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg>
             </div>
             <h3 class="service-card__title">Feniranje</h3>
@@ -203,7 +203,7 @@
 
           <!-- 6. Svečane frizure -->
           <article class="service-card reveal">
-            <div class="service-card__icon">
+            <div class="service-card__icon" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/></svg>
             </div>
             <h3 class="service-card__title">Svečane frizure</h3>
@@ -321,7 +321,7 @@
               <span class="team-card__role">Kreativni direktor &amp; Master Stylist</span>
               <div class="team-card__socials">
                 <a href="#kontakt" aria-label="Instagram Elena Kovač (Demo)">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
                 </a>
               </div>
             </div>
@@ -336,7 +336,7 @@
               <span class="team-card__role">Senior Colorist • Balayage Specijalista</span>
               <div class="team-card__socials">
                 <a href="#kontakt" aria-label="Instagram Luka Savić (Demo)">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
                 </a>
               </div>
             </div>
@@ -351,7 +351,7 @@
               <span class="team-card__role">Editorial &amp; Bridal Stylist</span>
               <div class="team-card__socials">
                 <a href="#kontakt" aria-label="Instagram Sara Mitrović (Demo)">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
                 </a>
               </div>
             </div>
@@ -366,7 +366,7 @@
               <span class="team-card__role">Specijalista za negu i oporavak kose</span>
               <div class="team-card__socials">
                 <a href="#kontakt" aria-label="Instagram Mina Đorđević (Demo)">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
                 </a>
               </div>
             </div>
@@ -524,7 +524,7 @@
 
           <div class="slider__controls">
             <button type="button" class="slider__btn" id="prev-slide" aria-label="Prethodna recenzija">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="15 18 9 12 15 6"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
             </button>
             <div class="slider__dots" role="tablist" aria-label="Izbor recenzije">
               <button type="button" class="slider__dot is-active" data-slide="0" aria-label="Recenzija 1"></button>
@@ -532,7 +532,7 @@
               <button type="button" class="slider__dot" data-slide="2" aria-label="Recenzija 3"></button>
             </div>
             <button type="button" class="slider__btn" id="next-slide" aria-label="Sledeća recenzija">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="9 18 15 12 9 6"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
             </button>
           </div>
         </div>
@@ -682,7 +682,7 @@
             <li><a href="#galerija">Galerija radova</a></li>
             <li><a href="#tim">Naš tim</a></li>
             <li><a href="#kontakt">Kontakt</a></li>
-            <li><a href="#" class="open-modal-btn">Zakaži termin</a></li>
+            <li><button type="button" class="footer__link-btn open-modal-btn">Zakaži termin</button></li>
           </ul>
         </div>
 
@@ -690,13 +690,13 @@
           <h4>Društvene mreže</h4>
           <div class="footer__socials">
             <a href="#kontakt" aria-label="Instagram (Demo)">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
             </a>
             <a href="#kontakt" aria-label="Pinterest (Demo)">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M8 20l4-9"/><path d="M10.7 14c.437 1.263 1.43 2 2.55 2c2.071 0 3.75-1.554 3.75-4a5 5 0 1 0-9.7 1.7"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 20l4-9"/><path d="M10.7 14c.437 1.263 1.43 2 2.55 2c2.071 0 3.75-1.554 3.75-4a5 5 0 1 0-9.7 1.7"/></svg>
             </a>
             <a href="mailto:atelier@studiolux-demo.example" aria-label="Email">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
             </a>
           </div>
         </div>
@@ -777,8 +777,8 @@
   </div>
 
   <!-- BACK TO TOP DUGME -->
-  <button id="back-to-top" class="back-to-top" aria-label="Povratak na vrh" title="Na vrh">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="18 15 12 9 6 15"/></svg>
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Povratak na vrh" title="Na vrh">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
   </button>
 
   <!-- 11. FIXED DEMO PORTFOLIO BADGE -->
